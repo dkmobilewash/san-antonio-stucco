@@ -17,7 +17,7 @@ export const pageSeo: Record<string, PageSeo> = {
   // ── Hub pages ──
 
   '/': {
-    title: 'Stucco Repair & Contractor San Antonio | 5.0★ Google',
+    title: 'Stucco Contractor San Antonio, TX | 5.0★ on Google',
     description: 'Cracked or leaking stucco? Licensed San Antonio crew for repair, painting & installation. 5.0★ on Google, own crew. Free estimate: (210) 871-8490.',
   },
   '/services': {
