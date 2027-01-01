@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-10-30",
+  "generatedAt": "2026-12-31",
   "routes": {
-    "/": "2026-10-30",
+    "/": "2026-11-18",
     "/about": "2026-10-14",
     "/alamo-heights": "2026-07-08",
     "/blog": "2026-10-30",
@@ -17,11 +17,11 @@
     "/blog/hire-stucco-contractor-san-antonio": "2026-10-06",
     "/blog/how-long-does-stucco-last-san-antonio": "2026-09-28",
     "/blog/how-much-does-it-cost-to-stucco-a-1000-sq-ft-house": "2026-09-26",
-    "/blog/how-san-antonio-weather-affects-stucco": "2026-10-02",
+    "/blog/how-san-antonio-weather-affects-stucco": "2026-12-31",
     "/blog/how-to-clean-stucco": "2026-09-26",
     "/blog/life-expectancy-of-a-stucco-house": "2026-09-26",
     "/blog/protecting-stucco-from-texas-heat": "2026-09-30",
-    "/blog/signs-your-stucco-needs-repair": "2026-10-02",
+    "/blog/signs-your-stucco-needs-repair": "2026-12-31",
     "/blog/stucco-maintenance-checklist-san-antonio": "2026-09-30",
     "/blog/stucco-repair-near-me-san-antonio-guide": "2026-10-06",
     "/blog/stucco-repair-vs-replacement-guide": "2026-10-06",
@@ -43,7 +43,7 @@
     "/live-oak": "2026-07-08",
     "/new-braunfels": "2026-07-08",
     "/projects": "2026-10-14",
-    "/quote": "2026-10-14",
+    "/quote": "2026-11-18",
     "/residential-stucco": "2026-10-30",
     "/san-antonio": "2026-07-29",
     "/schertz": "2026-07-08",
@@ -53,8 +53,8 @@
     "/stone-oak": "2026-07-08",
     "/stucco-installation": "2026-10-30",
     "/stucco-painting": "2026-10-30",
-    "/stucco-remodeling": "2026-10-30",
-    "/stucco-repairs": "2026-10-30",
+    "/stucco-remodeling": "2026-12-31",
+    "/stucco-repairs": "2026-12-31",
     "/stucco-replacement": "2026-10-30",
     "/universal-city": "2026-07-08"
   }

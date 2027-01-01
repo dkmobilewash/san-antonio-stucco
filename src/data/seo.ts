@@ -81,7 +81,7 @@ export const pageSeo: Record<string, PageSeo> = {
   },
   '/stucco-painting': {
     title: 'Stucco Painting San Antonio TX | Exterior Texture & Paint',
-    description: 'Repaint your San Antonio stucco with elastomeric coatings that bridge hairline cracks and last 10–15 years. Free estimate: (210) 871-8490.',
+    description: 'Stucco painting in San Antonio — elastomeric coatings that bridge cracks, block UV and last 10–15 years. Own crew, no subs. Free estimate: (210) 871-8490.',
   },
 
   // ── Location pages ──
